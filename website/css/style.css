@@ -1,0 +1,7 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,sans-serif;line-height:1.6;}
+header{background:#0a192f;color:#fff;padding:20px;}
+nav a{color:#fff;margin-right:15px;text-decoration:none;}
+main{padding:40px;}
+footer{background:#eee;text-align:center;padding:20px;margin-top:40px;}
+@media(max-width:768px){nav{display:flex;flex-direction:column;}}

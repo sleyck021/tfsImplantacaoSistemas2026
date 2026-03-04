@@ -1,0 +1,1 @@
+Documentação técnica do processo de instalação, permissões e segurança.
